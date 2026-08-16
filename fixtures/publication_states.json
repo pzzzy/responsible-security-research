@@ -1,0 +1,8 @@
+{
+  "_notice": "SYNTHETIC FIXTURE — invented metadata only",
+  "anonymous": [{"id": "example-published-1", "state": "published"}],
+  "preview": [
+    {"id": "example-published-1", "state": "published"},
+    {"id": "example-draft-1", "state": "draft"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_notice": "SYNTHETIC FIXTURE — inert local strings; no network URLs",
+  "cases": [
+    {"name": "plain", "value": "Thanks for your order"},
+    {"name": "markup", "value": "<b>synthetic text</b>"},
+    {"name": "long", "value": "EXAMPLE EXAMPLE EXAMPLE EXAMPLE EXAMPLE"}
+  ]
+}

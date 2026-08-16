@@ -1,0 +1,17 @@
+# SYNTHETIC TEMPLATE — contains no target information
+title: "Generalized assessment"
+authorization: "owned system, explicit program, or synthetic fixture"
+scope:
+  allowed: ["example.com"]
+  excluded: ["all other systems"]
+methods:
+  - "passive review of public, directly referenced artifacts"
+stop_conditions:
+  - "sufficient evidence"
+  - "personal data or a credible secret"
+  - "authorization ambiguity"
+evidence:
+  classification: "E1"
+  retained: "sanitized notes only"
+result: "observed | not-observed | unknown"
+publication_review: "pending"
